@@ -42,3 +42,17 @@ Edit `src/style-examples.ts` with your own LinkedIn posts to train the draft gen
 ## Built by
 
 [Jonas Heller](https://jonasheller.info) — Assistant Professor of Marketing, Maastricht University.
+
+## Lanes and Typefully drafts (Dec 2026)
+
+Every article gets a `lane`:
+
+- `field`: AI meets marketing, consumer behaviour or service research (lead lane, +25 score)
+- `phd`: PhD, postdoc and early academic careers (+15)
+- `other`: everything else (-10, shown but never auto-drafted)
+
+Rules live in `scripts/lanes.ts`. The UI topic menu has lane filters.
+
+Typefully drafts are made by a Claude scheduled task (Mon field, Tue PhD, Thu field) that reads `articles.json` from the live site, checks the full article, runs an independent review and saves a **draft** tagged `needs-review`. It never schedules or publishes.
+
+`scripts/typefully-draft.ts` is a key-based fallback for running the same pick from the command line: needs `ANTHROPIC_API_KEY` and `TYPEFULLY_API_KEY`. Test without keys: `DRY_RUN=1 LANE=field npm run draft`.

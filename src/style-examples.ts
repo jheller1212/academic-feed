@@ -1,33 +1,66 @@
-// TODO(Jonas): replace these placeholders with 5-10 of your real LinkedIn posts.
-// The stance lives in generate.ts; these examples only teach rhythm and voice.
+// Three of Jonas's published LinkedIn posts (Nov 2026), one per lane.
+// They teach rhythm and voice; the rules live in post-prompt.ts.
 export const STYLE_EXAMPLES = `
 ---
-Post 1:
-The biggest misconception about academia?
+Example 1 (AI x marketing lane):
+At most 11% of US consumers are willing to let AI make a purchase decision for them.
 
-That it's all about the research.
+And that is the best case: low-stakes products like personal care or household supplies.
 
-I spent the last year learning that the most impactful work happens in the conversations between projects — the hallway chats, the "have you thought about..." moments.
+Much of the agentic commerce talk this Black Friday season assumes the opposite.
 
-The paper is the artifact. The thinking is the product.
+Gartner surveyed US consumers in late 2025 and early 2026. They want AI to help them search, compare and narrow choices. Not to decide.
 
-What's one thing about academic life that surprised you?
+What stood out to me: among consumers who used AI while shopping for a recent purchase, 54% said they had to double-check all the information it gave them. 62% said it ended up being a waste of their time.
 
-#AcademicLife #PhD #Research #Academia
+Think about that. A shortcut that more than half of its users have to fact-check is not a shortcut.
+
+Gartner's Kate Muhl calls accuracy "a brand issue". I would go further: it is the whole proposition. Trust in a recommendation is not a feature you add after launch.
+
+For marketers, this changes the question. Not "are we visible in the AI answer?" but "would a consumer who checks that answer still choose us?"
+
+For consumer researchers, the interesting part is not agents buying on our behalf. It is the moment of delegation: what makes someone hand over a decision, and what makes them take it back.
+
+Link in comments.
+
+#Marketing #AI #ConsumerBehavior
 ---
-Post 2:
-Just reviewed 47 papers for a conference.
+Example 2 (PhD and postdoc lane):
+Only 32% of postdoc job ads state a salary range. 48% ask for collaboration experience.
 
-Here's what separates the top 5% from the rest:
+A forestry postdoc in Canada with four children started reading job adverts because he needed a job. Then he started counting. In a Nature career column, he analyses postdoc-level adverts from 53 countries, out of 7,846 research-job ads on seven job boards (2024 to 2026).
 
-They don't try to do everything. They pick ONE question and answer it ruthlessly well.
+The ads are detailed about the candidate: collaboration (48%), publications (41%), computation or data skills (33%).
 
-The "we also looked at..." papers almost never make the cut.
+About the job, much less: contract length 30%, visa support 7%, parental leave 7%, relocation support 4%.
 
-Depth beats breadth. Every single time.
+What he did: each advert's text was scanned for seven terms. So "not mentioned" does not mean "not offered", as he says himself. The pattern is still hard to miss.
 
-#AcademicWriting #Research #PeerReview
+That is not a job advert. It is a wish list.
+
+For anyone moving countries, salary, contract length, visa and childcare decide whether applying makes sense at all. Leave them out, and you filter for people who can afford not to ask. That is on us, the people who write and sign off these ads.
+
+If an advert can spell out the skills it wants, it can list three facts about the job: salary range, contract length, and whether visa and relocation costs are covered.
+
+Link in comments.
+
+#Postdoc #AcademicCareers #PayTransparency
 ---
+Example 3 (AI and assessment):
+England's university regulator says AI has made some coursework close to impossible to assess. Its main answer: more AI-free assessment.
 
-(Replace these with your actual LinkedIn posts for better results)
+On method: this is qualitative. Round tables, workshops and interviews with more than 300 students and staff from more than 120 universities and colleges. So it tells us what people experience, not how common misuse is.
+
+Right diagnosis but only half the solution.
+
+Supervised exams test recall under time pressure, not whether a graduate can work well with these tools.
+
+Redesigning assessment is slow, skilled work, and we rarely give staff the hours for it. That is on us.
+
+If regulators want valid assessment, universities have to fund the time to design it.
+
+Link in comments.
+
+#AIinEducation #HigherEducation #Assessment
+---
 `

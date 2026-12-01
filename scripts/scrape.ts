@@ -2,6 +2,7 @@ import Parser from 'rss-parser'
 import { createHash } from 'crypto'
 import { readFileSync, writeFileSync, existsSync } from 'fs'
 import { join } from 'path'
+import { classifyLane, LANE_BOOST, AI_RE, type Lane } from './lanes'
 
 interface Article {
   id: string
@@ -14,6 +15,7 @@ interface Article {
   publishedAt: string
   scrapedAt: string
   topics: string[]
+  lane: Lane
 }
 
 interface SourceMeta {
@@ -128,6 +130,16 @@ const TOPICS_KEYWORDS: Record<string, { keywords: string[]; weight: number; requ
       'subscription', 'loyalty', 'churn', 'satisfaction',
     ],
     weight: 4,
+  },
+  'Service Research': {
+    keywords: [
+      'service research', 'service encounter', 'service failure', 'service recovery',
+      'service quality', 'service design', 'service robot', 'service employee',
+      'frontline', 'frontline employee', 'customer service', 'customer experience',
+      'customer journey', 'servicescape', 'self-service', 'human-ai interaction',
+      'conversational agent', 'virtual assistant', 'chatbot', 'customer engagement',
+    ],
+    weight: 5,
   },
   'Management & Organizations': {
     keywords: [
@@ -266,8 +278,8 @@ const FEEDS: FeedConfig[] = [
   { url: 'https://rss.arxiv.org/rss/econ.GN', source: 'arXiv - Economics', stanfordOnly: true, maxItems: 5 },
 
   // --- Secondary: Higher Ed publications (US) ---
-  { url: 'https://www.insidehighered.com/rss.xml', source: 'Inside Higher Ed' },
-  { url: 'https://www.highereddive.com/feeds/news/', source: 'Higher Ed Dive' },
+  { url: 'https://www.insidehighered.com/rss.xml', source: 'Inside Higher Ed', minScore: 12 },
+  { url: 'https://www.highereddive.com/feeds/news/', source: 'Higher Ed Dive', minScore: 12 },
 
   // --- Secondary: Higher Ed publications (Europe) ---
   { url: 'https://www.theguardian.com/education/higher-education/rss', source: 'The Guardian - Higher Education' },
@@ -276,6 +288,12 @@ const FEEDS: FeedConfig[] = [
 
   // --- Secondary: Research institutions ---
   { url: 'https://knowledge.wharton.upenn.edu/feed/', source: 'Knowledge at Wharton' },
+
+  // --- PhD and postdoc lane (added Dec 2026; the lane was starved) ---
+  { url: 'https://www.nature.com/subjects/careers.rss', source: 'Nature - Careers', maxAgeDays: 21 },
+  { url: 'https://thesiswhisperer.com/feed/', source: 'The Thesis Whisperer', maxAgeDays: 30, forcedTopics: ['PhD & PostDoc Life'], alwaysInclude: true },
+  { url: 'https://researchwhisperer.org/feed/', source: 'The Research Whisperer', maxAgeDays: 30, forcedTopics: ['Academic Careers'], alwaysInclude: true },
+  { url: 'https://patthomson.net/feed/', source: 'Patter (Pat Thomson)', maxAgeDays: 30, forcedTopics: ['PhD & PostDoc Life'], alwaysInclude: true, maxItems: 3 },
 
   // --- Secondary: Retraction Watch ---
   { url: 'https://retractionwatch.com/feed/', source: 'Retraction Watch' },
@@ -347,6 +365,8 @@ const MARKETING_JOURNAL_SOURCES = [
   'Journal of Marketing', 'Journal of Marketing Research', 'Marketing Science',
   'J. of the Acad. of Marketing Science', 'Journal of Consumer Research',
   'Journal of Consumer Psychology', 'Intl. Journal of Research in Marketing', 'Journal of Retailing',
+  'Journal of Service Research', 'Journal of Service Management', 'Journal of Interactive Marketing',
+  'Psychology & Marketing', 'Journal of Business Research', 'Marketing Letters',
 ]
 
 function generateWhyItMatters(topics: string[], source: string): string {
@@ -354,6 +374,8 @@ function generateWhyItMatters(topics: string[], source: string): string {
   if (MARKETING_JOURNAL_SOURCES.includes(source))
     return 'Marketing research — directly relevant to your field and audience.'
 
+  if (topics.includes('Service Research'))
+    return 'Service research: where AI meets customers and frontline staff.'
   if (topics.includes('Education System Critique'))
     return 'Where education is heading (or failing) — room for a critical, evidence-based take.'
   if (topics.includes('AI Hype & Critique'))
@@ -488,7 +510,10 @@ async function scrapeFeed(
       if (isArxiv) score = Math.round(score * 0.6)
       if (isArxiv && /stanford/i.test(rawBody)) score += 5
 
-      const summary = body.slice(0, 500)
+      const lane = classifyLane(title, body, feedConfig.source, topics)
+      score += LANE_BOOST[lane]
+
+      const summary = body.slice(0, 1500)
 
       articles.push({
         id: makeId(item.link),
@@ -501,6 +526,7 @@ async function scrapeFeed(
         publishedAt: pubDate.toISOString(),
         scrapedAt: now.toISOString(),
         topics,
+        lane,
       })
     }
 
@@ -525,6 +551,10 @@ interface CrossrefJournal {
   issn: string
   source: string
   forcedTopics: string[]
+  /** Keep only items whose title or abstract is about AI (for high-volume journals) */
+  requireAI?: boolean
+  /** How many recent works to request (default 20) */
+  rows?: number
 }
 
 const CROSSREF_JOURNALS: CrossrefJournal[] = [
@@ -532,14 +562,24 @@ const CROSSREF_JOURNALS: CrossrefJournal[] = [
   { issn: '1057-7408', source: 'Journal of Consumer Psychology', forcedTopics: ['Marketing & Consumer Behaviour'] },
   { issn: '0167-8116', source: 'Intl. Journal of Research in Marketing', forcedTopics: ['Marketing & Consumer Behaviour'] },
   { issn: '0022-4359', source: 'Journal of Retailing', forcedTopics: ['Marketing & Consumer Behaviour'] },
+  // Service research and AI-in-marketing outlets (added Dec 2026)
+  { issn: '1094-6705', source: 'Journal of Service Research', forcedTopics: ['Service Research'] },
+  { issn: '1757-5818', source: 'Journal of Service Management', forcedTopics: ['Service Research'] },
+  { issn: '1094-9968', source: 'Journal of Interactive Marketing', forcedTopics: ['Marketing & Consumer Behaviour'] },
+  { issn: '0923-0645', source: 'Marketing Letters', forcedTopics: ['Marketing & Consumer Behaviour'] },
+  // High-volume journals: keep only papers that are about AI
+  { issn: '0742-6046', source: 'Psychology & Marketing', forcedTopics: ['Marketing & Consumer Behaviour'], requireAI: true },
+  { issn: '0148-2963', source: 'Journal of Business Research', forcedTopics: ['Marketing & Consumer Behaviour'], requireAI: true, rows: 60 },
 ]
 
-async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Promise<Article[]> {
+/** Returns null on HTTP 429 so the caller can retry once */
+async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Promise<Article[] | null> {
   try {
-    const url = `https://api.crossref.org/journals/${journal.issn}/works?rows=20&sort=published&order=desc&select=title,published-online,published-print,issued,URL,abstract`
+    const url = `https://api.crossref.org/journals/${journal.issn}/works?rows=${journal.rows ?? 20}&sort=published&order=desc&select=title,published-online,published-print,issued,URL,abstract`
     const res = await fetch(url, {
       headers: { 'User-Agent': 'AcademicFeed/2.0 (mailto:j.heller@maastrichtuniversity.nl)' },
     })
+    if (res.status === 429) { console.error(`  ${journal.source}: HTTP 429, will retry once`); return null }
     if (!res.ok) throw new Error(`HTTP ${res.status}`)
     const data = await res.json() as { message: { items: Array<{ title?: string[]; URL?: string; abstract?: string; 'published-online'?: { 'date-parts': number[][] }; 'published-print'?: { 'date-parts': number[][] }; issued?: { 'date-parts': number[][] } }> } }
 
@@ -548,7 +588,8 @@ async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Pro
     const articles: Article[] = []
 
     for (const item of data.message.items) {
-      const title = item.title?.[0]
+      // SAGE prefixes ahead-of-print papers with "EXPRESS:"
+      const title = item.title?.[0] ? cleanHtml(item.title[0]).replace(/^EXPRESS:\s*/i, '') : undefined
       const link = item.URL
       if (!title || !link) continue
 
@@ -560,6 +601,7 @@ async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Pro
 
       const rawAbstract = item.abstract || ''
       const body = cleanHtml(rawAbstract)
+      if (journal.requireAI && !AI_RE.test(`${title} ${body}`)) continue
 
       let { topics, score: baseScore } = matchTopics(title, body)
       for (const ft of journal.forcedTopics) {
@@ -571,10 +613,13 @@ async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Pro
       // Apply priority source boost
       baseScore += 15
 
+      const lane = classifyLane(title, body, journal.source, topics)
+      baseScore += LANE_BOOST[lane]
+
       articles.push({
         id: makeId(link),
         title,
-        summary: body.slice(0, 500),
+        summary: body.slice(0, 1500),
         whyItMatters: generateWhyItMatters(topics, journal.source),
         relevanceScore: baseScore,
         url: link,
@@ -582,6 +627,7 @@ async function scrapeCrossref(journal: CrossrefJournal, maxAgeDays: number): Pro
         publishedAt: pubDate.toISOString(),
         scrapedAt: now.toISOString(),
         topics,
+        lane,
       })
     }
 
@@ -698,9 +744,14 @@ async function main() {
   }
 
   // Scrape Crossref journals (JCR, etc.)
-  const crossrefResults = await Promise.allSettled(
-    CROSSREF_JOURNALS.map((j) => scrapeCrossref(j, 90)),
-  )
+  // Sequential with a pause: Crossref answers 429 when ten journals arrive at once
+  const crossrefResults: PromiseSettledResult<Article[]>[] = []
+  for (const j of CROSSREF_JOURNALS) {
+    let res = await scrapeCrossref(j, 90)
+    if (res === null) { await new Promise((r) => setTimeout(r, 5000)); res = await scrapeCrossref(j, 90) }
+    crossrefResults.push({ status: 'fulfilled', value: res ?? [] })
+    await new Promise((r) => setTimeout(r, 1500))
+  }
 
   // Track source reliability
   const now = new Date().toISOString()

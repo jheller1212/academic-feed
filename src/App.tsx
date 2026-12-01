@@ -167,6 +167,8 @@ function ArticleCard({
       )}
 
       <div className="flex flex-wrap items-center gap-2">
+        {article.lane === 'field' && <Badge text="AI x Marketing lane" variant="pick" />}
+        {article.lane === 'phd' && <Badge text="PhD & Postdoc lane" variant="pick" />}
         {article.topics.map((t) => (
           <Badge key={t} text={t} variant="topic" />
         ))}
@@ -428,7 +430,9 @@ function filterArticles(articles: Article[], states: Record<string, ArticleState
     if (filter === 'seen' && !state.seen) return false
     if (filter === 'used' && !state.used) return false
     if (!showArxiv && a.source.startsWith('arXiv')) return false
-    if (topicFilter && !a.topics.includes(topicFilter)) return false
+    if (topicFilter?.startsWith('lane:')) {
+      if ((a.lane ?? 'other') !== topicFilter.slice(5)) return false
+    } else if (topicFilter && !a.topics.includes(topicFilter)) return false
     if (timeRange !== 'all') {
       const days = TIME_RANGES[timeRange].days
       const cutoff = Date.now() - days * 24 * 60 * 60 * 1000
@@ -751,6 +755,9 @@ export default function App() {
               className="px-3 py-1.5 rounded-lg text-sm bg-gray-100 dark:bg-gray-800 dark:text-gray-300 border-0"
             >
               <option value="">All topics</option>
+              <option value="lane:field">Lane: AI x Marketing / CB / Service</option>
+              <option value="lane:phd">Lane: PhD &amp; Postdoc</option>
+              <option value="lane:other">Lane: Other</option>
               {allTopics.map((t) => (
                 <option key={t} value={t}>
                   {t}
