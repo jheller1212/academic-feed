@@ -8,7 +8,7 @@
     "url": "https://doi.org/10.1177/10946705261481651",
     "source": "Journal of Service Research",
     "publishedAt": "2026-09-28T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "AI Hype & Critique",
       "Human Behaviour & Cognition",
@@ -27,7 +27,7 @@
     "url": "https://doi.org/10.1177/10949968261513673",
     "source": "Journal of Interactive Marketing",
     "publishedAt": "2026-11-30T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:17.140Z",
+    "scrapedAt": "2026-12-09T09:08:05.636Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -43,7 +43,7 @@
     "url": "https://doi.org/10.1002/mar.70306",
     "source": "Psychology & Marketing",
     "publishedAt": "2026-11-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:21.006Z",
+    "scrapedAt": "2026-12-09T09:08:23.791Z",
     "topics": [
       "AI & Emerging Tech",
       "AI Hype & Critique",
@@ -78,7 +78,7 @@
     "url": "https://doi.org/10.1002/jcpy.70044",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-10-20T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Higher Education",
       "Marketing & Consumer Behaviour"
@@ -94,7 +94,7 @@
     "url": "https://doi.org/10.1177/10946705261488165",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-14T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research",
@@ -111,7 +111,7 @@
     "url": "https://doi.org/10.1177/10949968261516477",
     "source": "Journal of Interactive Marketing",
     "publishedAt": "2026-12-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:17.140Z",
+    "scrapedAt": "2026-12-09T09:08:05.636Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -126,7 +126,7 @@
     "url": "https://doi.org/10.1177/10946705261501892",
     "source": "Journal of Service Research",
     "publishedAt": "2026-12-02T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research",
       "Management & Organizations"
@@ -142,7 +142,7 @@
     "url": "https://doi.org/10.1177/10946705261502655",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -158,7 +158,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01224-7",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-11-10T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -173,7 +173,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0964?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-09-18T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "AI Hype & Critique",
       "Marketing & Consumer Behaviour"
@@ -189,7 +189,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01226-5",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-11-10T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -204,7 +204,7 @@
     "url": "https://doi.org/10.1108/josm-11-2025-0577",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -219,10 +219,26 @@
     "url": "https://doi.org/10.1177/10946705261487151",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-20T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
+    ],
+    "lane": "field"
+  },
+  {
+    "id": "14d75a8bdd10",
+    "title": "Virtual reality (VR): Consumer need fulfillment and reduced real‐world consumption",
+    "summary": "Abstract As virtual reality (VR) use rapidly expands, understanding how immersive VR experiences affect consumers' subsequent desire for real‐world consumption is theoretically and practically important. Using fully immersive, headset‐based VR, this research examines whether VR experiences can substitute for subsequent real‐world consumption. We develop a need‐fulfillment account that sheds light on VR's motivational function. Among consumers with higher underlying needs, VR heightens motivated engagement relative to non‐VR media, thereby reducing their desire for subsequent real‐world consumption. Two field studies demonstrate that VR reduces desire not only for the directly simulated consumption but also for distinct real‐world consumption serving the same underlying need (e.g., relaxing tea or music after VR meditation). Laboratory experiments, including a skin conductance response (SCR) study, provide physiological and self‐report evidence of motivated engagement as a focal process. The effect among consumers with higher (vs. lower) need strength depends on whether the virtual experience is incomplete or standalone. These findings advance our understanding of VR as a means of consumers' need pursuit and offer practical guidance for managing its impact on real‐world demand.",
+    "whyItMatters": "Marketing research — directly relevant to your field and audience.",
+    "relevanceScore": 72,
+    "url": "https://doi.org/10.1002/jcpy.70050",
+    "source": "Journal of Consumer Psychology",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
+    "topics": [
+      "AI & Emerging Tech",
+      "Marketing & Consumer Behaviour"
     ],
     "lane": "field"
   },
@@ -235,7 +251,7 @@
     "url": "https://doi.org/10.1002/jcpy.70049",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-11-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -250,7 +266,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01217-6",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-21T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -266,7 +282,7 @@
     "url": "https://doi.org/10.1002/mar.70308",
     "source": "Psychology & Marketing",
     "publishedAt": "2026-11-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:21.006Z",
+    "scrapedAt": "2026-12-09T09:08:23.791Z",
     "topics": [
       "AI & Emerging Tech",
       "Human Behaviour & Cognition",
@@ -299,7 +315,7 @@
     "url": "https://doi.org/10.1108/josm-03-2026-0204",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations",
@@ -316,7 +332,7 @@
     "url": "https://doi.org/10.1177/10946705261501879",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -332,7 +348,7 @@
     "url": "https://doi.org/10.1002/jcpy.70043",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-10-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -363,7 +379,7 @@
     "url": "https://doi.org/10.1177/10946705261498173",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -379,7 +395,7 @@
     "url": "https://doi.org/10.1108/josm-11-2025-0643",
     "source": "Journal of Service Management",
     "publishedAt": "2026-10-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research",
       "Management & Organizations"
@@ -395,12 +411,27 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01218-5",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
     ],
     "lane": "other"
+  },
+  {
+    "id": "e74ad0aa689c",
+    "title": "Commentaries on “Time Will Tell: An Argument and Roadmap for Longitudinal Consumer Research”",
+    "summary": "Abstract Consumer research has long relied on studies conducted at a single time point, yet many of the phenomena it seeks to explain unfold over days, months, and even years. In their lead article in this Methods Dialogue, Rick et al. ( Journal of Consumer Psychology , this issue) argue that consumer researchers need to incorporate the variable of time more explicitly into their theories and empirical designs. They distinguish between the efficacy of an effect observed in a single session from its effectiveness over time. They also offer a roadmap for longitudinal consumer research that includes guidance on attrition and non‐compliance, a survey of researcher attitudes, a catalog of publicly available longitudinal datasets, and recommendations for journals and doctoral programs. The commentaries of this Methods Dialogue respond to the accepted, revised version of Rick et al.'s ( Journal of Consumer Psychology , this issue) lead article, which incorporated feedback from collaborative reviews. Following acceptance, three commentary teams provided independent assessments of the value of longitudinal consumer research. Labroo argues that problem specification should precede empirical specification rather than beginning with longitudinal methods themselves. She distinguishes whether a phenomenon requires temporal specification and whether it can be adequately represented by a focal behavior or instead requires specification of a broader behavioral system. Morales and Amir emphasi",
+    "whyItMatters": "Marketing research — directly relevant to your field and audience.",
+    "relevanceScore": 64,
+    "url": "https://doi.org/10.1002/jcpy.70052",
+    "source": "Journal of Consumer Psychology",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
+    "topics": [
+      "Marketing & Consumer Behaviour"
+    ],
+    "lane": "field"
   },
   {
     "id": "d1d2f4eb7a39",
@@ -426,7 +457,7 @@
     "url": "https://doi.org/10.1108/josm-11-2025-0622",
     "source": "Journal of Service Management",
     "publishedAt": "2026-10-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Management & Organizations",
       "Service Research"
@@ -442,7 +473,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.10.001",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "AI & Emerging Tech",
       "Marketing & Consumer Behaviour"
@@ -458,7 +489,7 @@
     "url": "https://doi.org/10.1108/josm-08-2025-0411",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -474,7 +505,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01206-9",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-23T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research",
@@ -491,7 +522,7 @@
     "url": "https://doi.org/10.1002/mar.70309",
     "source": "Psychology & Marketing",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:21.006Z",
+    "scrapedAt": "2026-12-09T09:08:23.791Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -506,7 +537,7 @@
     "url": "https://doi.org/10.1177/10946705261492116",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -522,7 +553,7 @@
     "url": "https://doi.org/10.1177/10946705261488161",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research",
       "Management & Organizations"
@@ -568,7 +599,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01211-y",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -598,7 +629,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0983?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-30T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "AI & Emerging Tech",
       "Marketing & Consumer Behaviour"
@@ -614,7 +645,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2023.0340?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-27T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "AI & Emerging Tech",
       "Marketing & Consumer Behaviour"
@@ -630,7 +661,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.09.008",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -660,7 +691,7 @@
     "url": "https://doi.org/10.1108/josm-08-2025-0421",
     "source": "Journal of Service Management",
     "publishedAt": "2026-09-24T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -691,7 +722,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01207-8",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-09-28T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -707,7 +738,7 @@
     "url": "https://doi.org/10.1002/jcpy.70040",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-10-12T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Human Behaviour & Cognition",
       "Marketing & Consumer Behaviour"
@@ -755,7 +786,7 @@
     "url": "https://doi.org/10.1002/mar.70310",
     "source": "Psychology & Marketing",
     "publishedAt": "2026-11-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:21.006Z",
+    "scrapedAt": "2026-12-09T09:08:23.791Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -770,7 +801,7 @@
     "url": "https://doi.org/10.1108/josm-11-2025-0609",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-12T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -785,7 +816,7 @@
     "url": "https://doi.org/10.1177/10946705261492132",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research"
     ],
@@ -800,7 +831,7 @@
     "url": "https://doi.org/10.1108/josm-03-2026-0263",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-10T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Research Culture",
       "Service Research"
@@ -816,7 +847,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01210-z",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -832,7 +863,7 @@
     "url": "https://doi.org/10.1177/10946705261488275",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-13T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research"
     ],
@@ -847,7 +878,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.09.010",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -862,7 +893,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09841-6",
     "source": "Marketing Letters",
     "publishedAt": "2026-09-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -892,7 +923,7 @@
     "url": "https://wonkhe.com/blogs/the-political-and-strategic-landscape-for-higher-education-collaboration",
     "source": "Wonkhe",
     "publishedAt": "2026-12-07T03:01:06.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.148Z",
+    "scrapedAt": "2026-12-09T09:06:07.917Z",
     "topics": [
       "Research Culture",
       "Higher Education",
@@ -941,7 +972,7 @@
     "url": "https://doi.org/10.1002/jcpy.70045",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-12-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -972,7 +1003,7 @@
     "url": "https://doi.org/10.1177/10946705261485818",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -1060,7 +1091,7 @@
     "url": "https://doi.org/10.1177/10946705261490021",
     "source": "Journal of Service Research",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -1124,7 +1155,7 @@
     "url": "https://codeactsineducation.wordpress.com/2026/11/20/challenging-and-critiquing-edtech-and-big-tech-in-education-a-call-for-conference-contributions/",
     "source": "Code Acts in Education (Williamson)",
     "publishedAt": "2026-11-20T13:07:49.000Z",
-    "scrapedAt": "2026-12-08T21:04:48.433Z",
+    "scrapedAt": "2026-12-09T09:06:06.218Z",
     "topics": [
       "Education System Critique",
       "Higher Education"
@@ -1140,7 +1171,7 @@
     "url": "https://doi.org/10.1177/10949968261506232",
     "source": "Journal of Interactive Marketing",
     "publishedAt": "2026-10-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:17.140Z",
+    "scrapedAt": "2026-12-09T09:08:05.636Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1155,7 +1186,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01220-x",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -1171,7 +1202,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01209-6",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-10T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -1215,7 +1246,7 @@
     "url": "https://doi.org/10.1108/josm-05-2025-0238",
     "source": "Journal of Service Management",
     "publishedAt": "2026-10-06T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -1260,7 +1291,7 @@
     "url": "https://www.highereddive.com/spons/academic-integrity-in-online-learning-the-advantage-is-in-the-data/875943/",
     "source": "Higher Ed Dive",
     "publishedAt": "2026-12-07T10:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.175Z",
+    "scrapedAt": "2026-12-09T09:06:07.212Z",
     "topics": [
       "Education System Critique",
       "Higher Education"
@@ -1336,7 +1367,7 @@
     "url": "https://doi.org/10.1177/10946705261502647",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations",
@@ -1353,7 +1384,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01213-w",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1368,7 +1399,7 @@
     "url": "https://doi.org/10.1177/10949968261503210",
     "source": "Journal of Interactive Marketing",
     "publishedAt": "2026-10-22T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:17.140Z",
+    "scrapedAt": "2026-12-09T09:08:05.636Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1383,7 +1414,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01208-7",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-09-23T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -1444,7 +1475,7 @@
     "url": "https://doi.org/10.1177/10946705261501869",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research",
       "Management & Organizations"
@@ -1558,34 +1589,6 @@
     ]
   },
   {
-    "id": "40141a05cd67",
-    "title": "Report: Texas Tech Regent Sought Deal With University Tenant",
-    "summary": "Report: Texas Tech Regent Sought Deal With University TenantJosh MoodyTue, 11/24/2026 - 03:00 AM Byline(s) Josh Moody",
-    "whyItMatters": "Research culture and how academia works — always gets engagement.",
-    "relevanceScore": 31,
-    "url": "https://www.insidehighered.com/news/quick-takes/2026/11/24/report-texas-tech-regent-sought-deal-university-tenant",
-    "source": "Inside Higher Ed",
-    "publishedAt": "2026-11-24T08:00:00.000Z",
-    "scrapedAt": "2026-11-25T03:54:38.293Z",
-    "topics": [
-      "Research Culture"
-    ]
-  },
-  {
-    "id": "9539b2fe3641",
-    "title": "What Does AI Leadership Even Mean?",
-    "summary": "What Does AI Leadership Even Mean?Elizabeth ReddenTue, 11/24/2026 - 03:00 AM Byline(s) Roberto Rey Agudo Purchasing an institutional subscription to Anthropic or ChatGPT and publishing an AI think piece somewhere hardly qualifies as leadership.",
-    "whyItMatters": "Management/org science — cross-disciplinary relevance for business school audience.",
-    "relevanceScore": 31,
-    "url": "https://www.insidehighered.com/opinion/views/2026/11/24/what-does-ai-leadership-even-mean-opinion",
-    "source": "Inside Higher Ed",
-    "publishedAt": "2026-11-24T08:00:00.000Z",
-    "scrapedAt": "2026-11-25T03:54:38.293Z",
-    "topics": [
-      "Management & Organizations"
-    ]
-  },
-  {
     "id": "2dbb1642deea",
     "title": "Chinese graduate students are now choosing to stay closer to home",
     "summary": "",
@@ -1609,7 +1612,7 @@
     "url": "https://www.highereddive.com/news/campus-maintenance-and-safety-factor-into-enrollment-decisions-survey-find/876621/",
     "source": "Higher Ed Dive",
     "publishedAt": "2026-12-08T10:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.175Z",
+    "scrapedAt": "2026-12-09T09:06:07.212Z",
     "topics": [
       "Higher Education"
     ],
@@ -1653,7 +1656,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag039",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-09-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Human Behaviour & Cognition",
       "Marketing & Consumer Behaviour"
@@ -1669,7 +1672,7 @@
     "url": "https://www.nature.com/articles/s41599-026-09501-0",
     "source": "Nature - Science, Tech & Society",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.192Z",
+    "scrapedAt": "2026-12-09T09:06:03.414Z",
     "topics": [
       "Management & Organizations"
     ],
@@ -1746,7 +1749,7 @@
     "url": "https://doi.org/10.1002/jcpy.70048",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-11-24T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1761,7 +1764,7 @@
     "url": "https://doi.org/10.1108/josm-02-2026-0143",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-13T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations",
@@ -1778,7 +1781,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01222-9",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-11-12T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1793,7 +1796,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.11.001",
     "source": "Journal of Retailing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1808,7 +1811,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09843-4",
     "source": "Marketing Letters",
     "publishedAt": "2026-10-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1823,7 +1826,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.09.007",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1838,7 +1841,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.10.001",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1853,7 +1856,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.10.003",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations"
@@ -1869,7 +1872,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.09.003",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1884,7 +1887,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag038",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-09-30T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1899,7 +1902,7 @@
     "url": "https://journals.sagepub.com/doi/abs/10.1177/00222437261490921?ai=2b4&mi=ehikzz&af=R",
     "source": "Journal of Marketing Research",
     "publishedAt": "2026-09-16T08:30:12.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.379Z",
+    "scrapedAt": "2026-12-09T09:06:04.426Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -1914,7 +1917,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag037",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-09-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2231,34 +2234,6 @@
     ]
   },
   {
-    "id": "f81a0908dea4",
-    "title": "A membrane-guided strategy for optimizing proton exchange membrane fuel cells via spatially controlled acid distribution",
-    "summary": "Science Advances, Volume 12, Issue 47, November 2026.",
-    "whyItMatters": "Management/org science — cross-disciplinary relevance for business school audience.",
-    "relevanceScore": 27,
-    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aed2935?af=R",
-    "source": "Science Advances",
-    "publishedAt": "2026-11-20T08:00:00.000Z",
-    "scrapedAt": "2026-11-25T03:54:35.032Z",
-    "topics": [
-      "Management & Organizations"
-    ]
-  },
-  {
-    "id": "37372e78ee61",
-    "title": "SMAD4 loss drives cancer chromosomal instability through transcription-replication conflict–associated replication stress",
-    "summary": "Science Advances, Volume 12, Issue 47, November 2026.",
-    "whyItMatters": "Research culture and how academia works — always gets engagement.",
-    "relevanceScore": 27,
-    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2783?af=R",
-    "source": "Science Advances",
-    "publishedAt": "2026-11-20T08:00:00.000Z",
-    "scrapedAt": "2026-11-25T03:54:35.032Z",
-    "topics": [
-      "Research Culture"
-    ]
-  },
-  {
     "id": "f0913e642c6b",
     "title": "Transforming trash into treasure: Why consumers like personalized upcycling",
     "summary": "",
@@ -2472,7 +2447,7 @@
     "url": "https://doi.org/10.1177/10946705261490028",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Management & Organizations",
       "Service Research"
@@ -2488,7 +2463,7 @@
     "url": "https://doi.org/10.1177/10946705261480987",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Management & Organizations",
@@ -2505,7 +2480,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01202-z",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-02T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2520,7 +2495,7 @@
     "url": "https://doi.org/10.1108/josm-07-2026-0546",
     "source": "Journal of Service Management",
     "publishedAt": "2026-09-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -2622,7 +2597,7 @@
     "url": "https://retractionwatch.com/2026/12/05/weekend-reads-retraction-watchs-parent-nonprofit-wins-einstein-award-20000-journals-boast-dubious-impact-factors-the-edge-of-ai-chaos/",
     "source": "Retraction Watch",
     "publishedAt": "2026-12-05T11:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.426Z",
+    "scrapedAt": "2026-12-09T09:06:08.119Z",
     "topics": [
       "Research Culture"
     ],
@@ -2742,10 +2717,25 @@
     "url": "https://doi.org/10.1093/jcr/ucag026",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-09-18T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Research Culture",
       "Marketing & Consumer Behaviour"
+    ],
+    "lane": "other"
+  },
+  {
+    "id": "73bbe9075640",
+    "title": "Winning a research grant means making time to lead it",
+    "summary": "Christoph Trattner argues that big collaborative grants need explicit commitments on leadership, time, and support",
+    "whyItMatters": "Research culture and how academia works — always gets engagement.",
+    "relevanceScore": 21,
+    "url": "https://wonkhe.com/blogs/winning-a-research-grant-means-making-time-to-lead-it",
+    "source": "Wonkhe",
+    "publishedAt": "2026-12-09T00:03:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:07.917Z",
+    "topics": [
+      "Research Culture"
     ],
     "lane": "other"
   },
@@ -2758,7 +2748,7 @@
     "url": "https://www.insidehighered.com/news/quick-takes/2026/12/08/ousted-football-coach-sues-colorado-state-university",
     "source": "Inside Higher Ed",
     "publishedAt": "2026-12-08T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.144Z",
+    "scrapedAt": "2026-12-09T09:06:07.231Z",
     "topics": [
       "Research Culture"
     ],
@@ -2773,7 +2763,7 @@
     "url": "https://www.highereddive.com/news/gov-beshear-slams-university-of-kentucky-tech-policy-draft-to-ban-politica/876618/",
     "source": "Higher Ed Dive",
     "publishedAt": "2026-12-07T21:26:38.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.175Z",
+    "scrapedAt": "2026-12-09T09:06:07.212Z",
     "topics": [
       "Research Culture"
     ],
@@ -2806,21 +2796,6 @@
     "scrapedAt": "2026-12-07T05:46:41.064Z",
     "topics": [
       "Research Culture"
-    ],
-    "lane": "other"
-  },
-  {
-    "id": "d96acdb8ee46",
-    "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
-    "summary": "Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
-    "whyItMatters": "Where education is heading (or failing) — room for a critical, evidence-based take.",
-    "relevanceScore": 21,
-    "url": "https://www.nature.com/articles/d41586-026-03759-9",
-    "source": "Nature Careers",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:45.953Z",
-    "topics": [
-      "Education System Critique"
     ],
     "lane": "other"
   },
@@ -2922,7 +2897,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0261?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-11-25T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2937,7 +2912,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01228-3",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-11-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2952,7 +2927,7 @@
     "url": "https://doi.org/10.1177/10946705261496837",
     "source": "Journal of Service Research",
     "publishedAt": "2026-11-16T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Marketing & Consumer Behaviour",
       "Service Research"
@@ -2968,7 +2943,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0168?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-11-13T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2983,7 +2958,7 @@
     "url": "https://doi.org/10.1177/10949968261508771",
     "source": "Journal of Interactive Marketing",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:17.140Z",
+    "scrapedAt": "2026-12-09T09:08:05.636Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -2998,7 +2973,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0541?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-11-02T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3013,7 +2988,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2023.0382?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-29T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3028,7 +3003,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01216-7",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-21T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3043,7 +3018,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01214-9",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-15T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3058,7 +3033,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0292?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-12T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3073,7 +3048,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.1281?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-07T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3088,7 +3063,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0618?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-09-23T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3148,7 +3123,7 @@
     "url": "https://www.nature.com/articles/s41467-026-80260-x",
     "source": "Nature - Machine Learning",
     "publishedAt": "2026-12-06T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:44.998Z",
+    "scrapedAt": "2026-12-09T09:06:02.119Z",
     "topics": [
       "Education System Critique"
     ],
@@ -3298,6 +3273,21 @@
     ]
   },
   {
+    "id": "ae8d5389264a",
+    "title": "From risk lists to answerable decisions: a mechanism–institution–control framework for generative AI in employment and public administration",
+    "summary": "",
+    "whyItMatters": "AI/tech development with academic implications — trending topic.",
+    "relevanceScore": 19,
+    "url": "https://www.nature.com/articles/s44573-026-00053-7",
+    "source": "Nature - Science, Tech & Society",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:03.414Z",
+    "topics": [
+      "AI & Emerging Tech"
+    ],
+    "lane": "other"
+  },
+  {
     "id": "63e4b555397f",
     "title": "Tissue reconstruction with generative AI",
     "summary": "",
@@ -3313,21 +3303,6 @@
     "lane": "other"
   },
   {
-    "id": "367bba75b091",
-    "title": "Co-Defining Transparency for Clinical AI: A Replicable Participatory Methodology",
-    "summary": "arXiv:2611.28232v1 Announce Type: new Abstract: Transparency is the most invoked safeguard for clinical AI, yet frameworks (e.g. the EU AI Act, FUTURE-AI) are specified top-down by regulators and technical experts, not bottom-up by the frontline users whose trust and adoption they should calibrate. This disconnect exacerbates the central deployment failure of clinical AI, miscalibrated reliance and adoption (such as automation bias, deskilling, or disuse), which technical explanation alone does ",
-    "whyItMatters": "AI claims vs. evidence — fits your AI-forward-but-reflected angle.",
-    "relevanceScore": 19,
-    "url": "https://arxiv.org/abs/2611.28232",
-    "source": "arXiv - Human-Computer Interaction",
-    "publishedAt": "2026-11-24T05:00:00.000Z",
-    "scrapedAt": "2026-11-25T03:54:37.075Z",
-    "topics": [
-      "Research Culture",
-      "AI Hype & Critique"
-    ]
-  },
-  {
     "id": "26c77c38d277",
     "title": "A Mere Presence Effect of Asymmetric Information",
     "summary": "Abstract Differences in discretionary disclosures of quantitative product attributes often result in asymmetric information across products. For example, one brand of milk may feature its protein content on the package label, while the other does not. How do such asymmetric product claims affect consumer choices? The authors predict that consumers will be sensitive to the mere presence (vs. absence) of a quantified claim, judging a product that presents attribute quantity based on the valence of the disclosed attribute (positive vs. negative) regardless of the quantity communicated (e.g., high vs. low value of a low-evaluability attribute). Across eight pre-registered studies, the authors document a robust mere presence effect, in which consumers judge products more favorably when a positive quantitative quality-relevant attribute is presented even when the quantitative information represents a relatively low level of quality (and less favorably when a high-quality level of a negative attribute is presented). Our findings are consistent with an overgeneralized heuristic account, in which consumers rely on the valence of an attribute when it is presented, instead of the quantity conveyed. The findings demonstrate that when a non-evaluable quantitative attribute is made salient, asymmetric information disclosure may impede, rather than facilitate, consumers’ judgments of product quality.",
@@ -3336,7 +3311,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag040",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-10-19T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Human Behaviour & Cognition",
       "Marketing & Consumer Behaviour"
@@ -3352,7 +3327,7 @@
     "url": "https://wonkhe.com/blogs/a-new-approach-to-strategic-priority-grants",
     "source": "Wonkhe",
     "publishedAt": "2026-12-07T16:00:44.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.148Z",
+    "scrapedAt": "2026-12-09T09:06:07.917Z",
     "topics": [
       "Research Culture"
     ],
@@ -3382,7 +3357,7 @@
     "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2026/12/08/data-visualisation-is-not-neutral-how-charts-and-maps-shape-research-policy/",
     "source": "LSE Impact Blog",
     "publishedAt": "2026-12-08T12:01:04.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.032Z",
+    "scrapedAt": "2026-12-09T09:06:07.113Z",
     "topics": [
       "Science Policy & Funding"
     ],
@@ -3397,7 +3372,7 @@
     "url": "https://www.nature.com/articles/d41586-026-04008-9",
     "source": "Nature - Scientific Community",
     "publishedAt": "2026-12-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:45.147Z",
+    "scrapedAt": "2026-12-09T09:06:02.317Z",
     "topics": [
       "Research Culture"
     ],
@@ -3412,7 +3387,7 @@
     "url": "https://www.nature.com/articles/s41598-026-74499-z",
     "source": "Nature - Science, Tech & Society",
     "publishedAt": "2026-12-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.192Z",
+    "scrapedAt": "2026-12-09T09:06:03.414Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -3427,7 +3402,7 @@
     "url": "https://www.highereddive.com/news/week-in-review-hud-investigates-28-colleges-over-housing/876504/",
     "source": "Higher Ed Dive",
     "publishedAt": "2026-12-07T10:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.175Z",
+    "scrapedAt": "2026-12-09T09:06:07.212Z",
     "topics": [
       "Higher Education"
     ],
@@ -3442,7 +3417,7 @@
     "url": "https://www.nature.com/articles/s42256-026-01354-1",
     "source": "Nature - Scientific Community",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:45.147Z",
+    "scrapedAt": "2026-12-09T09:06:02.317Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -3457,7 +3432,7 @@
     "url": "https://www.nature.com/articles/s41592-026-03418-x",
     "source": "Nature - Machine Learning",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:44.998Z",
+    "scrapedAt": "2026-12-09T09:06:02.119Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3472,7 +3447,7 @@
     "url": "https://www.nature.com/articles/s41592-026-03294-5",
     "source": "Nature - Machine Learning",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:44.998Z",
+    "scrapedAt": "2026-12-09T09:06:02.119Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -3487,7 +3462,7 @@
     "url": "https://www.nature.com/articles/s41592-026-03292-7",
     "source": "Nature - Machine Learning",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:44.998Z",
+    "scrapedAt": "2026-12-09T09:06:02.119Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -3502,7 +3477,7 @@
     "url": "https://www.nature.com/articles/s41599-026-10032-x",
     "source": "Nature - Science, Tech & Society",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.192Z",
+    "scrapedAt": "2026-12-09T09:06:03.414Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3517,7 +3492,7 @@
     "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/faculty-prediction-series-ai-layoffs-and-the-future-of-management-in-2027/",
     "source": "Knowledge at Wharton",
     "publishedAt": "2026-12-04T17:24:59.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.273Z",
+    "scrapedAt": "2026-12-09T09:06:07.784Z",
     "topics": [
       "Academic Careers",
       "Management & Organizations"
@@ -3908,7 +3883,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.004",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -3953,7 +3928,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.006",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4028,7 +4003,7 @@
     "url": "https://doi.org/10.1002/jcpy.70046",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-11-28T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4103,7 +4078,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.10.005",
     "source": "Journal of Retailing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4118,7 +4093,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.002",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4133,7 +4108,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.005",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4148,7 +4123,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01215-8",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4163,7 +4138,7 @@
     "url": "https://doi.org/10.1002/jcpy.70041",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-10-04T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4178,7 +4153,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.09.011",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4193,7 +4168,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.09.006",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4208,7 +4183,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.10.002",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4223,7 +4198,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.09.004",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4296,7 +4271,7 @@
     "url": "https://doi.org/10.1108/josm-08-2025-0374",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-09T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -4311,7 +4286,7 @@
     "url": "https://doi.org/10.1177/10946705261474258",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-20T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Service Research"
     ],
@@ -4326,7 +4301,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03970-8",
     "source": "Nature - Scientific Community",
     "publishedAt": "2026-12-08T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:45.147Z",
+    "scrapedAt": "2026-12-09T09:06:02.317Z",
     "topics": [
       "Science Policy & Funding"
     ],
@@ -4341,7 +4316,7 @@
     "url": "https://www.nature.com/articles/s41598-026-81122-8",
     "source": "Nature - Human Behaviour",
     "publishedAt": "2026-12-06T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:45.229Z",
+    "scrapedAt": "2026-12-09T09:06:02.372Z",
     "topics": [
       "Human Behaviour & Cognition"
     ],
@@ -4476,7 +4451,7 @@
     "url": "https://blogs.lse.ac.uk/impactofsocialsciences/2026/12/04/where-and-how-do-the-social-sciences-shape-the-development-of-ai/",
     "source": "LSE Impact Blog",
     "publishedAt": "2026-12-04T11:00:09.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.032Z",
+    "scrapedAt": "2026-12-09T09:06:07.113Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -4491,7 +4466,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09846-1",
     "source": "Marketing Letters",
     "publishedAt": "2026-12-04T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4506,7 +4481,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09845-2",
     "source": "Marketing Letters",
     "publishedAt": "2026-12-03T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4521,7 +4496,7 @@
     "url": "https://doi.org/10.1108/josm-12-2025-0690",
     "source": "Journal of Service Management",
     "publishedAt": "2026-12-02T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Management & Organizations",
       "Service Research"
@@ -4537,7 +4512,7 @@
     "url": "https://doi.org/10.1108/josm-08-2025-0386",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Management & Organizations",
       "Service Research"
@@ -4553,7 +4528,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09844-3",
     "source": "Marketing Letters",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4568,7 +4543,7 @@
     "url": "https://doi.org/10.1177/10946705261496818",
     "source": "Journal of Service Research",
     "publishedAt": "2026-10-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:13.158Z",
+    "scrapedAt": "2026-12-09T09:07:27.829Z",
     "topics": [
       "Management & Organizations",
       "Service Research"
@@ -4584,7 +4559,7 @@
     "url": "https://doi.org/10.1002/jcpy.70042",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-09-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4599,7 +4574,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09839-0",
     "source": "Marketing Letters",
     "publishedAt": "2026-09-14T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4714,7 +4689,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag044",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4729,7 +4704,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.003",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4759,7 +4734,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag032",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4774,7 +4749,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag041",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4789,7 +4764,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag042",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-11-19T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4804,7 +4779,7 @@
     "url": "https://doi.org/10.1108/josm-12-2025-0678",
     "source": "Journal of Service Management",
     "publishedAt": "2026-11-19T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -4819,7 +4794,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.11.001",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4834,7 +4809,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.08.001",
     "source": "Journal of Retailing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4849,7 +4824,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.10.004",
     "source": "Journal of Retailing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4864,7 +4839,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.11.003",
     "source": "Journal of Retailing",
     "publishedAt": "2026-11-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4879,7 +4854,7 @@
     "url": "https://doi.org/10.1016/j.jretai.2026.09.005",
     "source": "Journal of Retailing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:11.193Z",
+    "scrapedAt": "2026-12-09T09:07:19.955Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4894,7 +4869,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.09.009",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4909,7 +4884,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.10.004",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4924,7 +4899,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.10.005",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4939,7 +4914,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.10.003",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4954,7 +4929,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.09.012",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4969,7 +4944,7 @@
     "url": "https://doi.org/10.1016/j.ijresmar.2026.10.002",
     "source": "Intl. Journal of Research in Marketing",
     "publishedAt": "2026-10-01T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:09.512Z",
+    "scrapedAt": "2026-12-09T09:06:56.573Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -4984,7 +4959,7 @@
     "url": "https://doi.org/10.1108/josm-11-2025-0630",
     "source": "Journal of Service Management",
     "publishedAt": "2026-09-29T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:14.954Z",
+    "scrapedAt": "2026-12-09T09:08:00.795Z",
     "topics": [
       "Service Research"
     ],
@@ -4999,7 +4974,7 @@
     "url": "https://doi.org/10.1007/s11002-026-09840-7",
     "source": "Marketing Letters",
     "publishedAt": "2026-09-24T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:19.228Z",
+    "scrapedAt": "2026-12-09T09:08:12.734Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5014,7 +4989,7 @@
     "url": "https://doi.org/10.1002/jcpy.70039",
     "source": "Journal of Consumer Psychology",
     "publishedAt": "2026-09-17T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:07.772Z",
+    "scrapedAt": "2026-12-09T09:06:50.548Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5029,7 +5004,7 @@
     "url": "https://doi.org/10.1093/jcr/ucag031",
     "source": "Journal of Consumer Research",
     "publishedAt": "2026-09-12T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:05:05.881Z",
+    "scrapedAt": "2026-12-09T09:06:29.996Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5118,7 +5093,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2024.07984?af=R",
     "source": "Management Science",
     "publishedAt": "2026-12-07T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.989Z",
+    "scrapedAt": "2026-12-09T09:06:04.538Z",
     "topics": [
       "Management & Organizations"
     ],
@@ -5200,6 +5175,21 @@
     "lane": "other"
   },
   {
+    "id": "d96acdb8ee46",
+    "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+    "summary": "",
+    "whyItMatters": "Where education is heading (or failing) — room for a critical, evidence-based take.",
+    "relevanceScore": 5,
+    "url": "https://www.nature.com/articles/d41586-026-03759-9",
+    "source": "Nature - Careers",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:07.342Z",
+    "topics": [
+      "Education System Critique"
+    ],
+    "lane": "other"
+  },
+  {
     "id": "365ea9bd777a",
     "title": "Faculty Prediction Series: Residential and Commercial Real Estate Trends for 2027",
     "summary": "Susan Wachter, professor of real estate at the Wharton School, shares her 2027 outlook for housing and commercial real estate.…Read More",
@@ -5223,7 +5213,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.1280?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-11-23T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5238,7 +5228,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01221-w",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5253,7 +5243,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0164?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-11-05T08:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5268,7 +5258,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.1274?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-30T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5283,7 +5273,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0392?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-30T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5298,7 +5288,7 @@
     "url": "https://link.springer.com/article/10.1007/s11747-026-01219-4",
     "source": "J. of the Acad. of Marketing Science",
     "publishedAt": "2026-10-27T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:47.440Z",
+    "scrapedAt": "2026-12-09T09:06:05.708Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5313,7 +5303,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0394?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-23T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5328,7 +5318,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0929?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-12T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5343,7 +5333,7 @@
     "url": "https://journals.sagepub.com/doi/abs/10.1177/00222437261491808?ai=2b4&mi=ehikzz&af=R",
     "source": "Journal of Marketing Research",
     "publishedAt": "2026-10-10T12:03:31.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.379Z",
+    "scrapedAt": "2026-12-09T09:06:04.426Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5358,7 +5348,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0145?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-10-05T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5373,7 +5363,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0800?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-09-18T07:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5388,7 +5378,7 @@
     "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2026.eb.v45n5?af=R",
     "source": "Marketing Science",
     "publishedAt": "2026-09-11T09:43:07.000Z",
-    "scrapedAt": "2026-12-08T21:04:46.512Z",
+    "scrapedAt": "2026-12-09T09:06:04.565Z",
     "topics": [
       "Marketing & Consumer Behaviour"
     ],
@@ -5403,7 +5393,7 @@
     "url": "https://hechingerreport.org/opinion-college-cost-of-living-estimates-confusing-colleges-must-do-better/",
     "source": "The Hechinger Report",
     "publishedAt": "2026-12-07T06:01:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:48.333Z",
+    "scrapedAt": "2026-12-09T09:06:06.274Z",
     "topics": [
       "Higher Education"
     ],
@@ -5494,7 +5484,7 @@
     "url": "https://www.nature.com/articles/d41586-026-02752-6",
     "source": "Nature - Careers",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.257Z",
+    "scrapedAt": "2026-12-09T09:06:07.342Z",
     "topics": [
       "Research Culture"
     ],
@@ -5509,7 +5499,7 @@
     "url": "https://www.nature.com/articles/d41586-026-03513-1",
     "source": "Nature - Careers",
     "publishedAt": "2026-11-25T00:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.257Z",
+    "scrapedAt": "2026-12-09T09:06:07.342Z",
     "topics": [
       "AI & Emerging Tech"
     ],
@@ -5561,6 +5551,21 @@
     "lane": "other"
   },
   {
+    "id": "e9d97b07110c",
+    "title": "Partial backpropagation for efficient neural network training and adaptation",
+    "summary": "arXiv:2612.11777v1 Announce Type: cross Abstract: Omitting gradients from early network layers can reduce computation, but the resulting time savings depend on how omitted updates affect learning. We examined how update scheduling, optimizer-state treatment, and execution conditions influenced this tradeoff across convolutional neural network (CNN) and Vision Transformer (ViT) training and adaptation. In a prespecified nine-seed CIFAR-10 ResNet-18 confirmation, loss-gated partial backpropagation with Adam moment continuation (LGPB-MC) reduced training time by 10.24% relative to full Adam, with an accuracy difference of -0.548 percentage point within the 1.0-point noninferiority margin. CNN controls favored continuing prefix motion over freezing by 0.577 point; offline rate-matched schedules remained competitive. In a 300-epoch ViT experiment, loss gating incurred a 14.705-point accuracy deficit, compared with 1.227 points for matched periodic selection at comparable time savings. During five-epoch adaptation of trained ViT checkpoints, periodic updates saved 19.69-20.84% of complete time beyond optimized bfloat16 (BF16) execution, although one of two sources exceeded the 0.30-point accuracy screen. A prespecified Oxford-IIIT Pet evaluation used an ImageNet-pretrained ResNet-18, 24 fresh adaptation seeds, and an untouched official test set. Primary periodic-r4 refreshing saved 25.83% but failed the accuracy criterion (-0.558 point). Secondary prefix freezing saved 34.96%, with",
+    "whyItMatters": "AI/tech development with academic implications — trending topic.",
+    "relevanceScore": 0,
+    "url": "https://arxiv.org/abs/2612.11777",
+    "source": "arXiv - AI",
+    "publishedAt": "2026-12-09T05:00:00.000Z",
+    "scrapedAt": "2026-12-09T09:06:06.387Z",
+    "topics": [
+      "AI & Emerging Tech"
+    ],
+    "lane": "other"
+  },
+  {
     "id": "665620ecb930",
     "title": "Students Lose Motivation When Teachers Use AI",
     "summary": "Middle and high school students whose teachers use AI to prepare instructional material are less motivated and confident in the classroom, according to a Wharton study.…Read More",
@@ -5569,7 +5574,7 @@
     "url": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/",
     "source": "Knowledge at Wharton",
     "publishedAt": "2026-12-08T17:00:39.000Z",
-    "scrapedAt": "2026-12-08T21:04:49.273Z",
+    "scrapedAt": "2026-12-09T09:06:07.784Z",
     "topics": [
       "Human Behaviour & Cognition"
     ],
@@ -5658,7 +5663,7 @@
     "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/",
     "source": "Retraction Watch",
     "publishedAt": "2026-12-07T14:38:24.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.426Z",
+    "scrapedAt": "2026-12-09T09:06:08.119Z",
     "topics": [
       "Research Culture"
     ],
@@ -5673,7 +5678,7 @@
     "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/",
     "source": "Retraction Watch",
     "publishedAt": "2026-12-04T18:31:22.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.426Z",
+    "scrapedAt": "2026-12-09T09:06:08.119Z",
     "topics": [
       "Research Culture"
     ],
@@ -5733,7 +5738,7 @@
     "url": "https://patthomson.net/2026/11/26/why-do-you-love-writing/",
     "source": "Patter (Pat Thomson)",
     "publishedAt": "2026-11-26T08:02:17.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.326Z",
+    "scrapedAt": "2026-12-09T09:06:08.062Z",
     "topics": [
       "PhD & PostDoc Life"
     ],
@@ -5748,7 +5753,7 @@
     "url": "https://researchwhisperer.org/2026/11/24/why-fund-writing-retreats/",
     "source": "The Research Whisperer",
     "publishedAt": "2026-11-23T22:00:00.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.322Z",
+    "scrapedAt": "2026-12-09T09:06:08.018Z",
     "topics": [
       "Academic Careers"
     ],
@@ -5763,7 +5768,7 @@
     "url": "https://patthomson.net/2026/11/11/theory-concept-framework-whats-the-difference/",
     "source": "Patter (Pat Thomson)",
     "publishedAt": "2026-11-11T01:21:29.000Z",
-    "scrapedAt": "2026-12-08T21:04:50.326Z",
+    "scrapedAt": "2026-12-09T09:06:08.062Z",
     "topics": [
       "PhD & PostDoc Life"
     ],
